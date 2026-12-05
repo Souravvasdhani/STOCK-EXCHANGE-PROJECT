@@ -1,10 +1,8 @@
-import os
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Reading CSV file (works from any location)
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-df = pd.read_csv(os.path.join(BASE_DIR, "stock_data.csv"))
+# Reading CSV file
+df = pd.read_csv("stock_data.csv")
 
 # Calculating price change
 df["Price_Change"] = df["Closing_Price"] - df["Opening_Price"]
