@@ -1,7 +1,4 @@
-# Stock Exchange Management System
-**Subject:** Informatics Practices (Class XII)
-**Submitted by:** yashvardhan chahar | **Roll No.:** 40 | **School:** st.clare's sen. sec. school
- **Session:** 2026-27
+
 
 ---
 
